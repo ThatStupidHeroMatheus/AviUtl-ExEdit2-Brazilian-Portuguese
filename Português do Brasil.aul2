@@ -198,10 +198,13 @@ effect.name=Aplique um gradiente à imagem.
 
 [Tips.グラデーションマップ]
 effect.name=Substitui cores com base no brilho da imagem.
+位相=Especifique a posição inicial para a transição de claro para escuro do degradê.
+周期=Especifique o ciclo de claro e escuro no gradiente.
 色補間=Especifique o espaço de cores usado para interpolar entre as cores especificadas.
 暗部色=Especifique a cor para as áreas escuras do gradiente.
 明部色=Especifique a cor para a área clara do gradiente.
 パターン画像=Especifique a imagem de gradiente de cor (barra de cores).
+マップのループ=Especifique se deve haver repetição com base nos valores de claro e escuro do degradê.
 
 [Effect]
 ; オブジェクト、フィルタ効果の名称
@@ -1338,6 +1341,8 @@ YUVレンジ=Gama de cores YUV
 色=Cor
 フォント=Fonte
 絵文字=Emoji
+レイヤーを複製=Duplicar camada
+現在のレイヤーを複製=Duplicar camada do cursor
 
 [Message]
 ; ツールチップ、メッセージボックス等のメッセージ
