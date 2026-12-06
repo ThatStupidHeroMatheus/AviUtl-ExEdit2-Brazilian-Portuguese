@@ -1343,6 +1343,7 @@ YUVレンジ=Gama de cores YUV
 絵文字=Emoji
 レイヤーを複製=Duplicar camada
 現在のレイヤーを複製=Duplicar camada do cursor
+レイヤーのロック時にオブジェクトのプレビュー編集もロック=Desativar edição de pré-visualização quando a camada estiver bloqueada
 
 [Message]
 ; ツールチップ、メッセージボックス等のメッセージ
@@ -1715,6 +1716,8 @@ PCをスリープ=Coloque seu PC em modo de suspensão
 ホイールクリックで右クリック操作=Clique com a rodinha para clique com o botão direito
 Alt+左クリックで右クリック操作=Alt + clique com o botão esquerdo + clique com o botão direito
 シーンチェンジ=Mudança de cena
+Windows標準コントロールを優先=Priorize os controles de janela padrão
+デフォルト=Padrão
 ;OK=OK
 Cancel=Cancelar
 
