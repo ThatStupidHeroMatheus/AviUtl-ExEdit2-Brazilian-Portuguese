@@ -3,6 +3,8 @@
 ; ProgramData\aviutl2\Languageに配置すると言語の設定に追加される
 ;
 ; Traduzido por: TSHM
+;
+; Licença: WTFPL
 
 [Language]
 ; 言語ファイルの情報
@@ -1718,6 +1720,12 @@ Alt+左クリックで右クリック操作=Alt + clique com o botão esquerdo +
 シーンチェンジ=Mudança de cena
 Windows標準コントロールを優先=Priorize os controles de janela padrão
 デフォルト=Padrão
+アプリケーション標準=Padrões de Aplicativo
+ドロップダウンリスト表示=Exibir lista suspensa
+フォントのサンプル文字=Texto de exemplo da fonte
+フォントのドロップダウンリストに非表示を適用する=Aplicar ocultação à lista suspensa de fontes
+フォントのドロップダウンリストに表示順を適用する=Aplicar ordenação à lista suspensa de fontes
+サンプル=Amostra
 ;OK=OK
 Cancel=Cancelar
 
