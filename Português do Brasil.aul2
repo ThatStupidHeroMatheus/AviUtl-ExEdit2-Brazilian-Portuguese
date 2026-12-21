@@ -1346,6 +1346,7 @@ YUVレンジ=Gama de cores YUV
 レイヤーを複製=Duplicar camada
 現在のレイヤーを複製=Duplicar camada do cursor
 レイヤーのロック時にオブジェクトのプレビュー編集もロック=Desativar edição de pré-visualização quando a camada estiver bloqueada
+プリセットを作成=Criar predefinição
 
 [Message]
 ; ツールチップ、メッセージボックス等のメッセージ
@@ -1726,6 +1727,11 @@ Windows標準コントロールを優先=Priorize os controles de janela padrão
 フォントのドロップダウンリストに非表示を適用する=Aplicar ocultação à lista suspensa de fontes
 フォントのドロップダウンリストに表示順を適用する=Aplicar ordenação à lista suspensa de fontes
 サンプル=Amostra
+オブジェクト追加メニュー表示=Exibir menu de objetos
+プリセット適用メニュー表示=Exibir menu de predefinições
+標準メニュー形式=Formato de menu padrão
+ツリービュー形式=Exibição em árvore
+右クリックメニュー以外のみツリービュー形式=Exibição em árvore apenas fora do menu de contexto (Clique com o botão direito)
 ;OK=OK
 Cancel=Cancelar
 
